@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-03",
+ "as_of": "2026-12-08",
  "review_url": "https://claude.ai/artifact/UMxmPwDFi26b7JDztzv8pf",
  "assumptions": {
   "target": 3300,
@@ -42,6 +42,26 @@
  ],
  "listings": [
   {
+   "id": "419-alamito-ave",
+   "address": "419 Alamito Ave",
+   "city": "Kyle",
+   "lat": 29.951987,
+   "lng": -97.853172,
+   "ask": 325000.0,
+   "status": "Active",
+   "loan_type": "UNKNOWN",
+   "rate": 0.0425,
+   "allin": 2464,
+   "verdict": "Tracked",
+   "verdict_class": "mid",
+   "liked": false,
+   "miles_to_work": 44.0,
+   "redfin": "https://www.redfin.com/TX/Kyle/419-Alamito-Ave-78640/home/189990531",
+   "sqft": 2085,
+   "lot": 4356,
+   "photo": "photos/419-alamito-ave.jpg"
+  },
+  {
    "id": "127-new-hampton-way",
    "address": "127 New Hampton Way",
    "city": "San Marcos",
@@ -59,7 +79,7 @@
    "redfin": "https://www.redfin.com/TX/San-Marcos/127-New-Hampton-Way-78666/home/174998087",
    "sqft": 1396,
    "lot": 4922,
-   "photo": null
+   "photo": "photos/127-new-hampton-way.jpg"
   },
   {
    "id": "7903-sutcliffe-dr",
@@ -79,7 +99,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/7903-Sutcliffe-Dr-78744/home/205656160",
    "sqft": 1541,
    "lot": 967,
-   "photo": null
+   "photo": "photos/7903-sutcliffe-dr.jpg"
   },
   {
    "id": "159-invierno-st",
@@ -119,7 +139,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/12016-Cimaizon-Dr-78725/home/169739248",
    "sqft": 1864,
    "lot": 4791,
-   "photo": null
+   "photo": "photos/12016-cimaizon-dr.jpg"
   },
   {
    "id": "13705-sherri-berry-way",
@@ -179,27 +199,7 @@
    "redfin": "https://www.redfin.com/TX/Georgetown/133-Konik-Rd-78626/home/167594640",
    "sqft": 2043,
    "lot": 6703,
-   "photo": null
-  },
-  {
-   "id": "7120-silver-star-ln",
-   "address": "7120 Silver Star Ln",
-   "city": "Austin",
-   "lat": 30.1601605,
-   "lng": -97.7261291,
-   "ask": 365000.0,
-   "status": "Pending",
-   "loan_type": "FHA",
-   "rate": 0.02875,
-   "allin": 2672,
-   "verdict": "Within target",
-   "verdict_class": "ok",
-   "liked": false,
-   "miles_to_work": 28.3,
-   "redfin": "https://www.redfin.com/TX/Austin/7120-Silver-Star-Ln-78744/home/190672807",
-   "sqft": 1775,
-   "lot": 5318,
-   "photo": "photos/7120-silver-star-ln.jpg"
+   "photo": "photos/133-konik-rd.jpg"
   },
   {
    "id": "214-lidell-st",
@@ -208,12 +208,12 @@
    "lat": 30.554621,
    "lng": -97.5502504,
    "ask": 299900.0,
-   "status": "Active",
+   "status": "OFF MARKET",
    "loan_type": "FHA",
    "rate": 0.02875,
    "allin": 2319,
-   "verdict": "Within target",
-   "verdict_class": "ok",
+   "verdict": "Off market",
+   "verdict_class": "off",
    "liked": false,
    "miles_to_work": 5.9,
    "redfin": "https://www.redfin.com/TX/Hutto/214-Lidell-St-78634/home/32624275",
@@ -319,7 +319,7 @@
    "redfin": "https://www.redfin.com/TX/Manor/12917-Briarcreek-Loop-78653/home/30970381",
    "sqft": 1332,
    "lot": 7440,
-   "photo": null
+   "photo": "photos/12917-briarcreek-loop.jpg"
   },
   {
    "id": "13000-brahmin-dr",
@@ -359,7 +359,7 @@
    "redfin": "https://www.redfin.com/TX/Manor/14412-Callan-Ct-78653/home/109916705",
    "sqft": 1370,
    "lot": 4791,
-   "photo": null
+   "photo": "photos/14412-callan-ct.jpg"
   },
   {
    "id": "302-lone-star-blvd",
@@ -402,6 +402,46 @@
    "photo": "photos/10900-american-mustang-loop.jpg"
   },
   {
+   "id": "12606-dairywork-rd",
+   "address": "12606 Dairywork Rd",
+   "city": "Buda",
+   "lat": 30.1082276,
+   "lng": -97.7815843,
+   "ask": 379000.0,
+   "status": "Active",
+   "loan_type": "UNKNOWN",
+   "rate": 0.0275,
+   "allin": 2400,
+   "verdict": "Tracked",
+   "verdict_class": "mid",
+   "liked": false,
+   "miles_to_work": 32.4,
+   "redfin": "https://www.redfin.com/TX/Buda/12606-Dairywork-Rd-78610/home/176808337",
+   "sqft": 2469,
+   "lot": 5941,
+   "photo": "photos/12606-dairywork-rd.jpg"
+  },
+  {
+   "id": "616-heinatz-flat-ln",
+   "address": "616 Heinatz Flat Ln",
+   "city": "Leander",
+   "lat": 30.5826243,
+   "lng": -97.8639723,
+   "ask": 410000.0,
+   "status": "Active",
+   "loan_type": "FHA",
+   "rate": 0.04,
+   "allin": 3264,
+   "verdict": "Tracked",
+   "verdict_class": "mid",
+   "liked": false,
+   "miles_to_work": 12.9,
+   "redfin": "https://www.redfin.com/TX/Leander/616-Heinatz-Flat-Ln-78641/home/110198020",
+   "sqft": 1963,
+   "lot": 6355,
+   "photo": "photos/616-heinatz-flat-ln.jpg"
+  },
+  {
    "id": "11204-silo-valley-dr",
    "address": "11204 Silo Valley Dr",
    "city": "Austin",
@@ -439,7 +479,7 @@
    "redfin": "https://www.redfin.com/TX/Round-Rock/6533-Leonardo-Cv-78665/home/171207953",
    "sqft": 3122,
    "lot": 9796,
-   "photo": null
+   "photo": "photos/6533-leonardo-cv.jpg"
   },
   {
    "id": "114-creston-st",
@@ -459,7 +499,7 @@
    "redfin": "https://www.redfin.com/TX/Hutto/114-Creston-St-78634/home/32578299",
    "sqft": 2012,
    "lot": 7980,
-   "photo": null
+   "photo": "photos/114-creston-st.jpg"
   },
   {
    "id": "309-treasure-trove-path",
@@ -519,7 +559,7 @@
    "redfin": "https://www.redfin.com/TX/Hutto/329-Stonebrook-Dr-78634/home/198351225",
    "sqft": 1913,
    "lot": 5266,
-   "photo": null
+   "photo": "photos/329-stonebrook-dr.jpg"
   },
   {
    "id": "1929-autumn-run-ln",
@@ -548,12 +588,12 @@
    "lat": 30.5176236,
    "lng": -97.5601071,
    "ask": 285000.0,
-   "status": "Active",
+   "status": "OFF MARKET",
    "loan_type": "VA",
    "rate": 0.0225,
    "allin": 1662,
-   "verdict": "Within target",
-   "verdict_class": "ok",
+   "verdict": "Off market",
+   "verdict_class": "off",
    "liked": false,
    "miles_to_work": 6.1,
    "redfin": "https://www.redfin.com/TX/Hutto/206-Killian-Loop-78634/home/32609319",
@@ -588,7 +628,7 @@
    "lat": 29.943127,
    "lng": -97.8946974,
    "ask": 275000.0,
-   "status": "Active",
+   "status": "Contingent",
    "loan_type": "UNKNOWN",
    "rate": 0.03,
    "allin": 1948,
@@ -620,6 +660,26 @@
    "sqft": 2127,
    "lot": 4791,
    "photo": "photos/10221-buster-dr.jpg"
+  },
+  {
+   "id": "144-riverhill-dr",
+   "address": "144 Riverhill Dr",
+   "city": "Georgetown",
+   "lat": 30.6552427,
+   "lng": -97.8090375,
+   "ask": 349900.0,
+   "status": "Active",
+   "loan_type": "FHA",
+   "rate": 0.0425,
+   "allin": 2915,
+   "verdict": "Tracked",
+   "verdict_class": "mid",
+   "liked": false,
+   "miles_to_work": 11.5,
+   "redfin": "https://www.redfin.com/TX/Georgetown/144-Riverhill-Dr-78628/home/175890833",
+   "sqft": 1463,
+   "lot": 4451,
+   "photo": "photos/144-riverhill-dr.jpg"
   },
   {
    "id": "13105-john-calhoun-dr",
@@ -679,7 +739,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/5712-Xene-Dr-78724/home/172472636",
    "sqft": 1464,
    "lot": 5828,
-   "photo": null
+   "photo": "photos/5712-xene-dr.jpg"
   },
   {
    "id": "15304-harkness-pass",
@@ -699,7 +759,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/15304-Harkness-Pass-78725/home/169745128",
    "sqft": 2029,
    "lot": 6273,
-   "photo": null
+   "photo": "photos/15304-harkness-pass.jpg"
   },
   {
    "id": "2324-willkomen-way",
@@ -739,7 +799,7 @@
    "redfin": "https://www.redfin.com/TX/Georgetown/116-Hares-Foot-Cv-78626/home/171214254",
    "sqft": 2121,
    "lot": 6181,
-   "photo": null
+   "photo": "photos/116-hares-foot-cv.jpg"
   },
   {
    "id": "1049-sussex-way",
@@ -779,7 +839,7 @@
    "redfin": "https://www.redfin.com/TX/Liberty-Hill/313-Pendent-Dr-78642/home/144202364",
    "sqft": 2250,
    "lot": 8973,
-   "photo": null
+   "photo": "photos/313-pendent-dr.jpg"
   },
   {
    "id": "2001-fannie-fannie-rd",
@@ -799,7 +859,7 @@
    "redfin": "https://www.redfin.com/TX/Georgetown/2001-Fannie-Rd-78633/home/193997329",
    "sqft": 1654,
    "lot": null,
-   "photo": null
+   "photo": "photos/2001-fannie-fannie-rd.jpg"
   },
   {
    "id": "105-lidell-st",
@@ -882,6 +942,26 @@
    "photo": "photos/1520-clearview-loop.jpg"
   },
   {
+   "id": "321-quarry-springs-dr",
+   "address": "321 Quarry Springs Dr",
+   "city": "San Marcos",
+   "lat": 29.8772757,
+   "lng": -97.9546426,
+   "ask": 439900.0,
+   "status": "Active",
+   "loan_type": "VA",
+   "rate": 0.03125,
+   "allin": 3162,
+   "verdict": "Tracked",
+   "verdict_class": "mid",
+   "liked": false,
+   "miles_to_work": 50.8,
+   "redfin": "https://www.redfin.com/TX/San-Marcos/321-Quarry-Springs-Dr-78666/home/33836539",
+   "sqft": 2023,
+   "lot": 22259,
+   "photo": "photos/321-quarry-springs-dr.jpg"
+  },
+  {
    "id": "8720-mina-dr",
    "address": "8720 Mina Dr",
    "city": "Austin",
@@ -899,7 +979,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/8720-Mina-Dr-78747/home/169745374",
    "sqft": 2223,
    "lot": 6969,
-   "photo": null
+   "photo": "photos/8720-mina-dr.jpg"
   },
   {
    "id": "1709-perez-st-2",
@@ -908,12 +988,12 @@
    "lat": 30.2830768,
    "lng": -97.6922901,
    "ask": 479000.0,
-   "status": "Active per other sites",
+   "status": "UNKNOWN - not on Redfin since 11/02; other sites show it listed",
    "loan_type": "UNKNOWN",
    "rate": 0.025,
    "allin": 3443,
-   "verdict": "Within target +10%",
-   "verdict_class": "mid",
+   "verdict": "Off market",
+   "verdict_class": "off",
    "liked": false,
    "miles_to_work": 19.6,
    "redfin": "https://www.redfin.com/TX/Austin/1709-Perez-St-78721/unit-2/home/146082933",
@@ -1027,11 +1107,11 @@
    "city": "Kyle",
    "lat": 29.9541468,
    "lng": -97.8526182,
-   "ask": 280000.0,
+   "ask": 270000.0,
    "status": "Active",
    "loan_type": "UNKNOWN",
    "rate": 0.02875,
-   "allin": 1856,
+   "allin": 1828,
    "verdict": "Within target",
    "verdict_class": "ok",
    "liked": false,
@@ -1059,7 +1139,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/7809-Jackson-Graham-Dr-78724/home/172477123",
    "sqft": 1795,
    "lot": 4800,
-   "photo": null
+   "photo": "photos/7809-jackson-graham-dr.jpg"
   },
   {
    "id": "7524-saginaw-dr",
@@ -1079,7 +1159,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/7524-Saginaw-Dr-78754/home/169739920",
    "sqft": 2217,
    "lot": 4399,
-   "photo": null
+   "photo": "photos/7524-saginaw-dr.jpg"
   },
   {
    "id": "11816-jackson-falls-way",
@@ -1119,7 +1199,7 @@
    "redfin": "https://www.redfin.com/TX/Austin/15103-Retha-Pass-78725/home/172473371",
    "sqft": 1697,
    "lot": 6242,
-   "photo": null
+   "photo": "photos/15103-retha-pass.jpg"
   }
  ]
 }
